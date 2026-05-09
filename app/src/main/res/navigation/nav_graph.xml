@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/loginFragment">
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.example.reclutamiento_desafio3dsm104.ui.auth.LoginFragment"
+        android:label="@string/sign_in"
+        tools:layout="@layout/fragment_login">
+        <action
+            android:id="@+id/action_loginFragment_to_registerFragment"
+            app:destination="@id/registerFragment" />
+        <action
+            android:id="@+id/action_loginFragment_to_homeFragment"
+            app:destination="@id/homeFragment"
+            app:popUpTo="@id/nav_graph"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/registerFragment"
+        android:name="com.example.reclutamiento_desafio3dsm104.ui.auth.RegisterFragment"
+        android:label="@string/register"
+        tools:layout="@layout/fragment_register">
+        <action
+            android:id="@+id/action_registerFragment_to_homeFragment"
+            app:destination="@id/homeFragment"
+            app:popUpTo="@id/nav_graph"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.reclutamiento_desafio3dsm104.ui.home.HomeFragment"
+        android:label="Inicio"
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_homeFragment_to_jobListFragment"
+            app:destination="@id/jobListFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_myApplicationsFragment"
+            app:destination="@id/myApplicationsFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_reviewApplicationsFragment"
+            app:destination="@id/reviewApplicationsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/myApplicationsFragment"
+        android:name="com.example.reclutamiento_desafio3dsm104.ui.applications.MyApplicationsFragment"
+        android:label="@string/mis_aplicaciones"
+        tools:layout="@layout/fragment_my_applications" />
+
+    <fragment
+        android:id="@+id/jobListFragment"
+        android:name="com.example.reclutamiento_desafio3dsm104.ui.jobs.JobListFragment"
+        android:label="@string/available_jobs"
+        tools:layout="@layout/fragment_job_list" />
+
+    <fragment
+        android:id="@+id/reviewApplicationsFragment"
+        android:name="com.example.reclutamiento_desafio3dsm104.ui.applications.ReviewApplicationsFragment"
+        android:label="@string/review_applications"
+        tools:layout="@layout/fragment_review_applications" />
+</navigation>
+

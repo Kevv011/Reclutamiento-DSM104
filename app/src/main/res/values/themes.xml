@@ -1,0 +1,38 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.ReclutamientoDesafio3DSM104" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Brand Colors -->
+        <item name="colorPrimary">@color/primary_coral</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+        <item name="android:windowBackground">@color/canvas_cream</item>
+        <item name="colorSurface">@color/canvas_cream</item>
+        <item name="colorOnSurface">@color/ink_dark</item>
+        <item name="colorError">@color/error_red</item>
+        <item name="colorOutline">@color/hairline</item>
+
+        <!-- UI Elements -->
+        <item name="colorPrimaryContainer">@color/surface_card</item>
+        <item name="colorOnPrimaryContainer">@color/ink_dark</item>
+
+        <item name="android:editTextColor">@color/body_text</item>
+        <item name="android:textColorHint">@color/muted_text</item>
+    </style>
+
+    <style name="Theme.ReclutamientoDesafio3DSM104" parent="Base.Theme.ReclutamientoDesafio3DSM104" />
+
+    <!-- Custom Button Style -->
+    <style name="Widget.App.Button.Coral" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/primary_coral</item>
+        <item name="android:textColor">@color/on_primary</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.App.Medium</item>
+    </style>
+
+    <!-- Shape Appearances -->
+    <style name="ShapeAppearance.App.Medium" parent="ShapeAppearance.Material3.MediumComponent">
+        <item name="cornerSize">8dp</item>
+    </style>
+
+    <style name="ShapeAppearance.App.Large" parent="ShapeAppearance.Material3.LargeComponent">
+        <item name="cornerSize">12dp</item>
+    </style>
+</resources>

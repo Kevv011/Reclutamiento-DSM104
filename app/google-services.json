@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "532844274207",
+    "project_id": "reclutamiento---dsm104",
+    "storage_bucket": "reclutamiento---dsm104.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:532844274207:android:1db31d9165a7e5a31deb2a",
+        "android_client_info": {
+          "package_name": "com.example.reclutamiento_desafio3dsm104"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCrVoLJCgb5gPb_SqLYE0-CORRLIbAI4sY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
